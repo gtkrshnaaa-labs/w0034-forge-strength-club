@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T07:40:52.699669Z",
+  "project": "Forge Strength Club",
+  "packages": [
+    {
+      "id": "task-002-forge-strength-club",
+      "path": "tasks/task-002-forge-strength-club",
+      "revision": 1,
+      "score": 100,
+      "evidence": "12/12",
+      "seal": "e54dabb12b2b8a4aff791b2582c839c665799cff40aeb91e4a3773f412e48a69"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 12,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "1043c9cea3e4e4c41d92f9a139bf032020b24baeaaa351ef4ed938373092f8d8"
+}

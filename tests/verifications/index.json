@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Forge Strength Club",
+  "updated_at": "2026-12-17T07:40:52.699669Z",
+  "packages": [
+    {
+      "id": "task-002-forge-strength-club",
+      "path": "tasks/task-002-forge-strength-club",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "e54dabb12b2b8a4aff791b2582c839c665799cff40aeb91e4a3773f412e48a69"
+    }
+  ]
+}
