@@ -1,7 +1,7 @@
 {
   "repo": "w0034-forge-strength-club",
-  "runId": "run-002",
-  "capturedAt": "2026-12-17T11:41:32.197Z",
+  "runId": "run-003",
+  "capturedAt": "2026-12-17T12:09:20.630Z",
   "routes": [
     "/",
     "/pages/timetable.html",
@@ -13,7 +13,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -31,7 +31,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -49,7 +49,7 @@
     {
       "id": "timetable-desktop",
       "file": "03-timetable-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-timetable-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-timetable-desktop.jpg",
       "state": "desktop",
       "page": "/pages/timetable.html",
       "feature": "timetable",
@@ -67,7 +67,7 @@
     {
       "id": "timetable-booked",
       "file": "04-timetable-booked.jpg",
-      "relativePath": "screenshots/run-002/04-timetable-booked.jpg",
+      "relativePath": "screenshots/run-003/04-timetable-booked.jpg",
       "state": "class booked",
       "page": "/pages/timetable.html",
       "feature": "class booking",
@@ -85,7 +85,7 @@
     {
       "id": "timetable-two-booked",
       "file": "05-timetable-two-booked.jpg",
-      "relativePath": "screenshots/run-002/05-timetable-two-booked.jpg",
+      "relativePath": "screenshots/run-003/05-timetable-two-booked.jpg",
       "state": "week booked",
       "page": "/pages/timetable.html",
       "feature": "My week",
@@ -103,7 +103,7 @@
     {
       "id": "classes-desktop",
       "file": "06-classes-desktop.jpg",
-      "relativePath": "screenshots/run-002/06-classes-desktop.jpg",
+      "relativePath": "screenshots/run-003/06-classes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/classes.html",
       "feature": "class library",
@@ -121,7 +121,7 @@
     {
       "id": "classes-filtered",
       "file": "07-classes-filtered.jpg",
-      "relativePath": "screenshots/run-002/07-classes-filtered.jpg",
+      "relativePath": "screenshots/run-003/07-classes-filtered.jpg",
       "state": "conditioning filter",
       "page": "/pages/classes.html",
       "feature": "class filter",
@@ -139,7 +139,7 @@
     {
       "id": "membership-desktop",
       "file": "08-membership-desktop.jpg",
-      "relativePath": "screenshots/run-002/08-membership-desktop.jpg",
+      "relativePath": "screenshots/run-003/08-membership-desktop.jpg",
       "state": "desktop",
       "page": "/pages/membership.html",
       "feature": "membership",
@@ -157,7 +157,7 @@
     {
       "id": "membership-annual",
       "file": "09-membership-annual.jpg",
-      "relativePath": "screenshots/run-002/09-membership-annual.jpg",
+      "relativePath": "screenshots/run-003/09-membership-annual.jpg",
       "state": "annual billing",
       "page": "/pages/membership.html",
       "feature": "billing toggle",
@@ -175,7 +175,7 @@
     {
       "id": "membership-joined",
       "file": "10-membership-joined.jpg",
-      "relativePath": "screenshots/run-002/10-membership-joined.jpg",
+      "relativePath": "screenshots/run-003/10-membership-joined.jpg",
       "state": "induction requested",
       "page": "/pages/membership.html",
       "feature": "join confirmation",
@@ -193,7 +193,7 @@
     {
       "id": "coaches-desktop",
       "file": "11-coaches-desktop.jpg",
-      "relativePath": "screenshots/run-002/11-coaches-desktop.jpg",
+      "relativePath": "screenshots/run-003/11-coaches-desktop.jpg",
       "state": "desktop",
       "page": "/pages/coaches.html",
       "feature": "coaches",
@@ -211,7 +211,7 @@
     {
       "id": "timetable-mobile",
       "file": "12-timetable-mobile.jpg",
-      "relativePath": "screenshots/run-002/12-timetable-mobile.jpg",
+      "relativePath": "screenshots/run-003/12-timetable-mobile.jpg",
       "state": "mobile",
       "page": "/pages/timetable.html",
       "feature": "timetable mobile",
