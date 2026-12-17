@@ -1,0 +1,18 @@
+{
+  "name": "w0034-forge-strength-club",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design stock strength gym site with a weekly bookable timetable, class library with filters, monthly and annual membership pricing, and coach profiles.",
+  "scripts": {
+    "serve": "python3 -m http.server 4343 --bind 127.0.0.1",
+    "render:visuals": "node scripts/tools/render-visuals.js && python3 scripts/tools/optimize-visuals.py",
+    "test": "playwright test --config tests/playwright.config.js",
+    "test:headed": "playwright test --config tests/playwright.config.js --headed"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "three": "0.187.0"
+  },
+  "author": "gtkrshnaaa"
+}

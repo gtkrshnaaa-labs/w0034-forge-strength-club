@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timetable | Forge</title>
+    <meta name="description" content="Bookable weekly class timetable for Forge Strength Club with capped spots and a personal week panel." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#101010" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-timetable" data-page="timetable">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FS</span>
+    <span class="brand-text"><span class="brand-name">Forge</span><span class="brand-sub">Strength club and coaching floor</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link is-active" href="pages/timetable.html" aria-current="page">Timetable</a><a class="nav-link" href="pages/classes.html">Classes</a><a class="nav-link" href="pages/membership.html">Membership</a><a class="nav-link" href="pages/coaches.html">Coaches</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/membership.html">Start training</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="kicker">Weekly timetable / Autumnal block</p>
+    <h1>The board.</h1>
+    <p>Pick a day, book a capped spot, and see your week build in the panel. Bookings are held on this device for the demo; the front desk confirms by email in real life.</p>
+  </header>
+  <section class="tt-layout" aria-label="Weekly timetable">
+    <div class="tt-main">
+      <div class="day-tabs" role="group" aria-label="Choose a day"><button type="button" class="day-tab" data-day-tab="mon" aria-pressed="true">Monday</button><button type="button" class="day-tab" data-day-tab="tue" aria-pressed="false">Tuesday</button><button type="button" class="day-tab" data-day-tab="wed" aria-pressed="false">Wednesday</button><button type="button" class="day-tab" data-day-tab="thu" aria-pressed="false">Thursday</button><button type="button" class="day-tab" data-day-tab="fri" aria-pressed="false">Friday</button><button type="button" class="day-tab" data-day-tab="sat" aria-pressed="false">Saturday</button></div>
+      <section class="day-panel" id="day-mon" data-day-panel="mon" aria-label="Monday classes">
+      <div class="day-panel__head"><h2>Monday</h2><p>4 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="mon-0615">
+      <time class="slot-time" datetime="06:15">06:15</time>
+      <div class="slot-info"><h3>Barbell Club</h3><p>Dana Okoro / 60 min</p></div>
+      <span class="slot-spots" data-spots="mon-0615">5 of 12 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="mon-0615" data-class="Barbell Club" data-time="06:15" data-day="Monday" data-capacity="12" data-taken="7">Book spot</button>
+    </article><article class="slot" data-slot="mon-1215">
+      <time class="slot-time" datetime="12:15">12:15</time>
+      <div class="slot-info"><h3>Forge Express</h3><p>Milo Trent / 30 min</p></div>
+      <span class="slot-spots" data-spots="mon-1215">6 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="mon-1215" data-class="Forge Express" data-time="12:15" data-day="Monday" data-capacity="10" data-taken="4">Book spot</button>
+    </article><article class="slot" data-slot="mon-1730">
+      <time class="slot-time" datetime="17:30">17:30</time>
+      <div class="slot-info"><h3>Barbell Club</h3><p>Dana Okoro / 60 min</p></div>
+      <span class="slot-spots" data-spots="mon-1730">2 of 12 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="mon-1730" data-class="Barbell Club" data-time="17:30" data-day="Monday" data-capacity="12" data-taken="10">Book spot</button>
+    </article><article class="slot" data-slot="mon-1830">
+      <time class="slot-time" datetime="18:30">18:30</time>
+      <div class="slot-info"><h3>Kettlebell Engine</h3><p>Priya Shah / 45 min</p></div>
+      <span class="slot-spots" data-spots="mon-1830">4 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="mon-1830" data-class="Kettlebell Engine" data-time="18:30" data-day="Monday" data-capacity="10" data-taken="6">Book spot</button>
+    </article></div>
+    </section><section class="day-panel" id="day-tue" data-day-panel="tue" aria-label="Tuesday classes" hidden>
+      <div class="day-panel__head"><h2>Tuesday</h2><p>4 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="tue-0630">
+      <time class="slot-time" datetime="06:30">06:30</time>
+      <div class="slot-info"><h3>Kettlebell Engine</h3><p>Priya Shah / 45 min</p></div>
+      <span class="slot-spots" data-spots="tue-0630">5 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="tue-0630" data-class="Kettlebell Engine" data-time="06:30" data-day="Tuesday" data-capacity="10" data-taken="5">Book spot</button>
+    </article><article class="slot" data-slot="tue-1215">
+      <time class="slot-time" datetime="12:15">12:15</time>
+      <div class="slot-info"><h3>Express Strength</h3><p>Milo Trent / 30 min</p></div>
+      <span class="slot-spots" data-spots="tue-1215">7 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="tue-1215" data-class="Express Strength" data-time="12:15" data-day="Tuesday" data-capacity="10" data-taken="3">Book spot</button>
+    </article><article class="slot" data-slot="tue-1730">
+      <time class="slot-time" datetime="17:30">17:30</time>
+      <div class="slot-info"><h3>Boxing Fundamentals</h3><p>Leon Marsh / 50 min</p></div>
+      <span class="slot-spots" data-spots="tue-1730">2 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="tue-1730" data-class="Boxing Fundamentals" data-time="17:30" data-day="Tuesday" data-capacity="10" data-taken="8">Book spot</button>
+    </article><article class="slot" data-slot="tue-1830">
+      <time class="slot-time" datetime="18:30">18:30</time>
+      <div class="slot-info"><h3>Mobility &amp; Rehab</h3><p>Sofia Reyes / 40 min</p></div>
+      <span class="slot-spots" data-spots="tue-1830">6 of 8 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="tue-1830" data-class="Mobility &amp; Rehab" data-time="18:30" data-day="Tuesday" data-capacity="8" data-taken="2">Book spot</button>
+    </article></div>
+    </section><section class="day-panel" id="day-wed" data-day-panel="wed" aria-label="Wednesday classes" hidden>
+      <div class="day-panel__head"><h2>Wednesday</h2><p>4 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="wed-0615">
+      <time class="slot-time" datetime="06:15">06:15</time>
+      <div class="slot-info"><h3>Barbell Club</h3><p>Dana Okoro / 60 min</p></div>
+      <span class="slot-spots" data-spots="wed-0615">6 of 12 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="wed-0615" data-class="Barbell Club" data-time="06:15" data-day="Wednesday" data-capacity="12" data-taken="6">Book spot</button>
+    </article><article class="slot" data-slot="wed-1215">
+      <time class="slot-time" datetime="12:15">12:15</time>
+      <div class="slot-info"><h3>Forge Express</h3><p>Milo Trent / 30 min</p></div>
+      <span class="slot-spots" data-spots="wed-1215">5 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="wed-1215" data-class="Forge Express" data-time="12:15" data-day="Wednesday" data-capacity="10" data-taken="5">Book spot</button>
+    </article><article class="slot" data-slot="wed-1730">
+      <time class="slot-time" datetime="17:30">17:30</time>
+      <div class="slot-info"><h3>Olympic Lifting Lab</h3><p>Dana Okoro / 75 min</p></div>
+      <span class="slot-spots" data-spots="wed-1730">4 of 8 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="wed-1730" data-class="Olympic Lifting Lab" data-time="17:30" data-day="Wednesday" data-capacity="8" data-taken="4">Book spot</button>
+    </article><article class="slot" data-slot="wed-1900">
+      <time class="slot-time" datetime="19:00">19:00</time>
+      <div class="slot-info"><h3>Kettlebell Engine</h3><p>Priya Shah / 45 min</p></div>
+      <span class="slot-spots" data-spots="wed-1900">3 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="wed-1900" data-class="Kettlebell Engine" data-time="19:00" data-day="Wednesday" data-capacity="10" data-taken="7">Book spot</button>
+    </article></div>
+    </section><section class="day-panel" id="day-thu" data-day-panel="thu" aria-label="Thursday classes" hidden>
+      <div class="day-panel__head"><h2>Thursday</h2><p>4 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="thu-0630">
+      <time class="slot-time" datetime="06:30">06:30</time>
+      <div class="slot-info"><h3>Boxing Fundamentals</h3><p>Leon Marsh / 50 min</p></div>
+      <span class="slot-spots" data-spots="thu-0630">6 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="thu-0630" data-class="Boxing Fundamentals" data-time="06:30" data-day="Thursday" data-capacity="10" data-taken="4">Book spot</button>
+    </article><article class="slot" data-slot="thu-1215">
+      <time class="slot-time" datetime="12:15">12:15</time>
+      <div class="slot-info"><h3>Express Strength</h3><p>Sofia Reyes / 30 min</p></div>
+      <span class="slot-spots" data-spots="thu-1215">4 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="thu-1215" data-class="Express Strength" data-time="12:15" data-day="Thursday" data-capacity="10" data-taken="6">Book spot</button>
+    </article><article class="slot" data-slot="thu-1730">
+      <time class="slot-time" datetime="17:30">17:30</time>
+      <div class="slot-info"><h3>Barbell Club</h3><p>Dana Okoro / 60 min</p></div>
+      <span class="slot-spots" data-spots="thu-1730">3 of 12 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="thu-1730" data-class="Barbell Club" data-time="17:30" data-day="Thursday" data-capacity="12" data-taken="9">Book spot</button>
+    </article><article class="slot" data-slot="thu-1830">
+      <time class="slot-time" datetime="18:30">18:30</time>
+      <div class="slot-info"><h3>Mobility &amp; Rehab</h3><p>Sofia Reyes / 40 min</p></div>
+      <span class="slot-spots" data-spots="thu-1830">5 of 8 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="thu-1830" data-class="Mobility &amp; Rehab" data-time="18:30" data-day="Thursday" data-capacity="8" data-taken="3">Book spot</button>
+    </article></div>
+    </section><section class="day-panel" id="day-fri" data-day-panel="fri" aria-label="Friday classes" hidden>
+      <div class="day-panel__head"><h2>Friday</h2><p>3 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="fri-0615">
+      <time class="slot-time" datetime="06:15">06:15</time>
+      <div class="slot-info"><h3>Barbell Club</h3><p>Dana Okoro / 60 min</p></div>
+      <span class="slot-spots" data-spots="fri-0615">7 of 12 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="fri-0615" data-class="Barbell Club" data-time="06:15" data-day="Friday" data-capacity="12" data-taken="5">Book spot</button>
+    </article><article class="slot" data-slot="fri-1215">
+      <time class="slot-time" datetime="12:15">12:15</time>
+      <div class="slot-info"><h3>Forge Express</h3><p>Milo Trent / 30 min</p></div>
+      <span class="slot-spots" data-spots="fri-1215">2 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="fri-1215" data-class="Forge Express" data-time="12:15" data-day="Friday" data-capacity="10" data-taken="8">Book spot</button>
+    </article><article class="slot" data-slot="fri-1730">
+      <time class="slot-time" datetime="17:30">17:30</time>
+      <div class="slot-info"><h3>Friday Team Grind</h3><p>Priya Shah / 50 min</p></div>
+      <span class="slot-spots" data-spots="fri-1730">3 of 14 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="fri-1730" data-class="Friday Team Grind" data-time="17:30" data-day="Friday" data-capacity="14" data-taken="11">Book spot</button>
+    </article></div>
+    </section><section class="day-panel" id="day-sat" data-day-panel="sat" aria-label="Saturday classes" hidden>
+      <div class="day-panel__head"><h2>Saturday</h2><p>3 coached sessions</p></div>
+      <div class="slot-list"><article class="slot" data-slot="sat-0800">
+      <time class="slot-time" datetime="08:00">08:00</time>
+      <div class="slot-info"><h3>Saturday Team Grind</h3><p>Milo Trent / 60 min</p></div>
+      <span class="slot-spots" data-spots="sat-0800">4 of 16 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="sat-0800" data-class="Saturday Team Grind" data-time="08:00" data-day="Saturday" data-capacity="16" data-taken="12">Book spot</button>
+    </article><article class="slot" data-slot="sat-0915">
+      <time class="slot-time" datetime="09:15">09:15</time>
+      <div class="slot-info"><h3>Olympic Lifting Lab</h3><p>Dana Okoro / 75 min</p></div>
+      <span class="slot-spots" data-spots="sat-0915">3 of 8 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="sat-0915" data-class="Olympic Lifting Lab" data-time="09:15" data-day="Saturday" data-capacity="8" data-taken="5">Book spot</button>
+    </article><article class="slot" data-slot="sat-1030">
+      <time class="slot-time" datetime="10:30">10:30</time>
+      <div class="slot-info"><h3>Kettlebell Engine</h3><p>Priya Shah / 45 min</p></div>
+      <span class="slot-spots" data-spots="sat-1030">6 of 10 spots left</span>
+      <button type="button" class="btn btn--slim slot-btn" data-book="sat-1030" data-class="Kettlebell Engine" data-time="10:30" data-day="Saturday" data-capacity="10" data-taken="4">Book spot</button>
+    </article></div>
+    </section>
+    </div>
+    <aside class="my-week" aria-labelledby="my-week-title">
+      <p class="kicker kicker--light">Your training week</p>
+      <h2 id="my-week-title">My week</h2>
+      <p class="my-week__count" id="booked-count" role="status" aria-live="polite">0 sessions booked</p>
+      <ul class="booked-list" id="booked-list"></ul>
+      <p class="my-week__empty" id="booked-empty">Nothing booked yet. Choose a day and grab a spot on the board.</p>
+      <button type="button" class="btn btn--ghost btn--full" id="clear-bookings">Clear my week</button>
+      <p class="my-week__note">Need to cancel? Use the cancel button on any booked slot or clear the whole week here.</p>
+    </aside>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Forge</p>
+      <p class="footer-note">A strength club for beginners and lifers on the old foundry floor. Coached sessions, capped classes, no mirrors.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/timetable.html">Timetable</a><a href="pages/classes.html">Classes</a><a href="pages/membership.html">Membership</a><a href="pages/coaches.html">Coaches</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Forge Strength Club</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

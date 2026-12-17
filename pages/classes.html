@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classes | Forge</title>
+    <meta name="description" content="Strength, conditioning, boxing, and mobility classes at Forge Strength Club." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#101010" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-classes" data-page="classes">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FS</span>
+    <span class="brand-text"><span class="brand-name">Forge</span><span class="brand-sub">Strength club and coaching floor</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/timetable.html">Timetable</a><a class="nav-link is-active" href="pages/classes.html" aria-current="page">Classes</a><a class="nav-link" href="pages/membership.html">Membership</a><a class="nav-link" href="pages/coaches.html">Coaches</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/membership.html">Start training</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="kicker">Class library / Six formats</p>
+    <h1>Pick the work. We coach the rest.</h1>
+    <p>Every class is led by a named coach, capped for attention, and scaled to whoever turns up. Filter by lane to find your fit.</p>
+  </header>
+  <section class="classes-section" aria-labelledby="classes-list-title">
+    <div class="classes-bar">
+      <h2 id="classes-list-title" class="kicker">All formats</h2>
+      <div class="chip-row" role="group" aria-label="Filter classes by type">
+        <button type="button" class="chip" data-class-filter="All" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-class-filter="Strength" aria-pressed="false">Strength</button>
+        <button type="button" class="chip" data-class-filter="Conditioning" aria-pressed="false">Conditioning</button>
+        <button type="button" class="chip" data-class-filter="Boxing" aria-pressed="false">Boxing</button>
+        <button type="button" class="chip" data-class-filter="Mobility" aria-pressed="false">Mobility</button>
+      </div>
+      <p class="result-count" id="class-count" role="status" aria-live="polite">Showing 6 of 6 classes</p>
+    </div>
+    <div class="class-grid" id="class-grid"><article class="class-card" data-type="Strength">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-plate-stack.png" alt="Barbell Club equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Strength</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">60 min</span><span class="intensity"><span class="sr-only">Intensity 4 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <h3>Barbell Club</h3>
+    <p>Squat, press, and pull in a coached small group with a written progression for every member.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Dana Okoro</dd></div><div><dt>Runs</dt><dd>Mon, Wed, Thu, Fri</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article><article class="class-card" data-type="Conditioning">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-kettlebell.png" alt="Kettlebell Engine equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Conditioning</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">45 min</span><span class="intensity"><span class="sr-only">Intensity 3 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <h3>Kettlebell Engine</h3>
+    <p>Swings, carries, and circuits that build wind without wrecking your week.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Priya Shah</dd></div><div><dt>Runs</dt><dd>Mon, Tue, Wed, Sat</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article><article class="class-card" data-type="Boxing">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-boxing-glove.png" alt="Boxing Fundamentals equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Boxing</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">50 min</span><span class="intensity"><span class="sr-only">Intensity 3 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <h3>Boxing Fundamentals</h3>
+    <p>Stance, footwork, and clean straight punches on the bags. No sparring, ever.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Leon Marsh</dd></div><div><dt>Runs</dt><dd>Tue, Thu</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article><article class="class-card" data-type="Strength">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-punch-bag.png" alt="Olympic Lifting Lab equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Strength</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">75 min</span><span class="intensity"><span class="sr-only">Intensity 5 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <h3>Olympic Lifting Lab</h3>
+    <p>Snatch and clean-and-jerk technique in a group of eight with full platform space.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Dana Okoro</dd></div><div><dt>Runs</dt><dd>Wed, Sat</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article><article class="class-card" data-type="Mobility">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-dumbbells.png" alt="Mobility &amp; Rehab equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Mobility</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">40 min</span><span class="intensity"><span class="sr-only">Intensity 1 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <h3>Mobility &amp; Rehab</h3>
+    <p>Joint-friendly strength, hip and shoulder work, and a calm finish for stiff weeks.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Sofia Reyes</dd></div><div><dt>Runs</dt><dd>Tue, Thu</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article><article class="class-card" data-type="Conditioning">
+  <div class="class-card__media"><img src="assets/images/visuals/forge-medicine-ball.png" alt="Forge Express equipment render" width="720" height="720" loading="lazy" decoding="async" /><span class="class-type">Conditioning</span></div>
+  <div class="class-card__body">
+    <div class="class-card__top"><span class="class-duration">30 min</span><span class="intensity"><span class="sr-only">Intensity 3 out of 5</span><span class="intensity-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <h3>Forge Express</h3>
+    <p>Half an hour of full-body strength intervals for lunch breaks and tight schedules.</p>
+    <dl class="class-facts"><div><dt>Coach</dt><dd>Milo Trent</dd></div><div><dt>Runs</dt><dd>Mon, Wed, Fri</dd></div></dl>
+    <a class="btn btn--slim btn--line" href="pages/timetable.html">See times on the board</a>
+  </div>
+</article></div>
+    <div class="empty-state" id="class-empty" hidden><h2>No classes in that lane yet.</h2><p>Try another filter or show every format.</p><button type="button" class="btn btn--orange" data-reset-classes>Show all classes</button></div>
+  </section>
+  <section class="induction-band" aria-labelledby="induction-title">
+    <div><p class="kicker kicker--light">New to lifting?</p><h2 id="induction-title">Start with a 30-minute floor induction.</h2></div>
+    <p>Free for anyone with a first class booking. We cover rack heights, bar path basics, locker rooms, and which class to try first.</p>
+    <a class="btn btn--orange" href="pages/timetable.html">Book a class</a>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Forge</p>
+      <p class="footer-note">A strength club for beginners and lifers on the old foundry floor. Coached sessions, capped classes, no mirrors.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/timetable.html">Timetable</a><a href="pages/classes.html">Classes</a><a href="pages/membership.html">Membership</a><a href="pages/coaches.html">Coaches</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Forge Strength Club</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

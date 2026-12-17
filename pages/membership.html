@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership | Forge</title>
+    <meta name="description" content="Forge Strength Club membership plans with monthly and annual pricing and an induction request form." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#101010" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-membership" data-page="membership">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FS</span>
+    <span class="brand-text"><span class="brand-name">Forge</span><span class="brand-sub">Strength club and coaching floor</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/timetable.html">Timetable</a><a class="nav-link" href="pages/classes.html">Classes</a><a class="nav-link is-active" href="pages/membership.html" aria-current="page">Membership</a><a class="nav-link" href="pages/coaches.html">Coaches</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/membership.html">Start training</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="kicker">Membership / No joining fee</p>
+    <h1>Simple plans. Heavy lifting.</h1>
+    <p>Every plan includes the induction, the locker rooms, and a coach who learns your name. Pay weekly or annually and save roughly fifteen percent.</p>
+  </header>
+  <section class="plans-section" aria-labelledby="plans-title">
+    <div class="billing-bar">
+      <h2 id="plans-title" class="kicker">Three ways in</h2>
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button type="button" class="bill-btn" data-billing="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" class="bill-btn" data-billing="annual" aria-pressed="false">Annual / save 15%</button>
+      </div>
+      <p class="billing-status" id="billing-status" role="status" aria-live="polite">Showing monthly prices, billed weekly</p>
+    </div>
+    <div class="plan-grid"><article class="plan-card" data-plan-card="off-peak">
+      
+      <h3>Off-Peak</h3>
+      <p class="plan-desc">For shift workers and daytime lifters.</p>
+      <p class="plan-price"><span class="price-currency">$</span><strong data-price-monthly="29" data-price-annual="25">29</strong><span class="price-period">/ week</span></p>
+      <p class="plan-billing" data-billing-note>Billed weekly, cancel with two weeks notice</p>
+      <ul class="plan-features"><li>Classes before 4pm Monday to Friday</li><li>Weekend classes all day</li><li>Full open-gym floor access at off-peak times</li><li>Free floor induction</li></ul>
+      <button type="button" class="btn btn--line btn--full plan-choose" data-choose-plan="off-peak">Choose Off-Peak</button>
+    </article><article class="plan-card plan-card--featured" data-plan-card="unlimited">
+      <span class="plan-flag">Most booked</span>
+      <h3>Unlimited</h3>
+      <p class="plan-desc">The default Forge membership.</p>
+      <p class="plan-price"><span class="price-currency">$</span><strong data-price-monthly="49" data-price-annual="42">49</strong><span class="price-period">/ week</span></p>
+      <p class="plan-billing" data-billing-note>Billed weekly, cancel with two weeks notice</p>
+      <ul class="plan-features"><li>Unlimited booked classes any day</li><li>Open-gym floor access all opening hours</li><li>Free floor induction and cycle card</li><li>Two guest passes a month</li></ul>
+      <button type="button" class="btn btn--line btn--full plan-choose" data-choose-plan="unlimited">Choose Unlimited</button>
+    </article><article class="plan-card" data-plan-card="coaching-plus">
+      
+      <h3>Coaching+</h3>
+      <p class="plan-desc">Unlimited classes plus personal coaching.</p>
+      <p class="plan-price"><span class="price-currency">$</span><strong data-price-monthly="79" data-price-annual="67">79</strong><span class="price-period">/ week</span></p>
+      <p class="plan-billing" data-billing-note>Billed weekly, cancel with two weeks notice</p>
+      <ul class="plan-features"><li>Everything in Unlimited</li><li>One 60-minute 1:1 coaching session a month</li><li>Written six-week training block</li><li>Priority class booking window</li></ul>
+      <button type="button" class="btn btn--line btn--full plan-choose" data-choose-plan="coaching-plus">Choose Coaching+</button>
+    </article></div>
+  </section>
+  <section class="join-section" id="join" aria-labelledby="join-title">
+    <div class="join-intro">
+      <p class="kicker">Join the club</p>
+      <h2 id="join-title">Pick a plan, tell us who you are, and we will set up your induction.</h2>
+      <p>No payment is taken online. The front desk confirms your start date and induction time by email within one working day.</p>
+      <ul class="join-points"><li>First class free for new members</li><li>Cancel any time with two weeks notice</li><li>Student and emergency-services discount available at the desk</li></ul>
+    </div>
+    <form class="join-form" id="join-form" novalidate>
+      <div class="form-row"><div class="form-field"><label for="join-name">Full name</label><input id="join-name" name="name" type="text" autocomplete="name" required /></div><div class="form-field"><label for="join-email">Email</label><input id="join-email" name="email" type="email" autocomplete="email" required /></div></div>
+      <div class="form-row"><div class="form-field"><label for="join-plan">Plan</label><div class="select-wrap"><select id="join-plan" name="plan"><option value="off-peak">Off-Peak</option><option value="unlimited">Unlimited</option><option value="coaching-plus">Coaching+</option></select></div></div><div class="form-field"><label for="join-start">Preferred start</label><div class="select-wrap"><select id="join-start" name="start"><option value="This week">This week</option><option value="Next week">Next week</option><option value="Within a month">Within a month</option></select></div></div></div>
+      <div class="form-field"><label for="join-goal">Main goal <span class="optional">optional</span></label><textarea id="join-goal" name="goal" rows="2" placeholder="First pull-up, stronger squat, get back into training..."></textarea></div>
+      <div class="join-summary"><span>Your selection</span><strong id="join-summary-text">Unlimited / $49 per week / monthly</strong></div>
+      <button type="submit" class="btn btn--orange btn--full">Request my induction</button>
+      <p class="form-status" id="join-status" role="status" aria-live="polite">No payment today. We reply within one working day.</p>
+    </form>
+    <div class="join-result" id="join-result" hidden></div>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Forge</p>
+      <p class="footer-note">A strength club for beginners and lifers on the old foundry floor. Coached sessions, capped classes, no mirrors.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/timetable.html">Timetable</a><a href="pages/classes.html">Classes</a><a href="pages/membership.html">Membership</a><a href="pages/coaches.html">Coaches</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Forge Strength Club</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
