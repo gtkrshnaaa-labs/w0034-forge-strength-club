@@ -31,16 +31,16 @@
     "title": "Forge Strength Club complete site from PRD",
     "summary": "Design stock strength gym site with a weekly bookable timetable, class library with filters, monthly and annual membership pricing, and coach profiles.",
     "status": "verified",
-    "revision": 1,
+    "revision": 2,
     "created_at": "2026-12-17T07:40:51.488612Z",
-    "sealed_at": "2026-12-17T07:40:51.488612Z"
+    "sealed_at": "2026-12-17T11:41:32.217687Z"
   },
   "project": {
     "name": "Forge Strength Club",
     "path": "w0034-forge-strength-club",
     "branch": "devv",
-    "commit": "bfe80b10e5587e9fc1a766dc461c357fb4209c1e",
-    "task_file": "tasks/002-implement-bespoke-service-site.md"
+    "commit": "7497ee2aa2141a6e491b30d39e02e00d6e4002f7",
+    "task_file": "tasks/003-professional-design-audit.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c44403a1b32be5e8a2ab31a1263c00f9082722233582f6d7f35db39b2cd3e1ec",
-      "bytes": 360790
+      "sha256": "d7aed6667d70e80c4e0f27b2c089ee1ece620768da9b4c45870c842883f77b27",
+      "bytes": 326429
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cc2c6fad20f290342a77a90d8f4e6b22617cdf325ba6716582b44f4ec16d3b7e",
-      "bytes": 237527
+      "sha256": "07647b2e657aa04c28d82ec6057f36086c45bec24b7d405e0126a09ee8744a87",
+      "bytes": 235018
     },
     {
       "id": "timetable-desktop",
       "file": "03-timetable-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-timetable-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-timetable-desktop.jpg",
       "state": "desktop",
       "page": "/pages/timetable.html",
       "feature": "timetable",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "de8ef159b2af6df8190765804e8c74b1178cecda024ac7065612c3497a3e338d",
-      "bytes": 116309
+      "sha256": "af7eb0832ff3aa32b4baccf2b0bc7381546da96119a0f4adebc5200cda4f8469",
+      "bytes": 101103
     },
     {
       "id": "timetable-booked",
       "file": "04-timetable-booked.jpg",
-      "relativePath": "screenshots/run-001/04-timetable-booked.jpg",
+      "relativePath": "screenshots/run-002/04-timetable-booked.jpg",
       "state": "class booked",
       "page": "/pages/timetable.html",
       "feature": "class booking",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6c9675d2a762f6bc62934bcd1f5be6c656140c59a02298457c3c19b052b0a747",
-      "bytes": 119805
+      "sha256": "c2635e909fd50223040b0ca54efbc2a2301923576c3f5d1775a6a64482645f8e",
+      "bytes": 104905
     },
     {
       "id": "timetable-two-booked",
       "file": "05-timetable-two-booked.jpg",
-      "relativePath": "screenshots/run-001/05-timetable-two-booked.jpg",
+      "relativePath": "screenshots/run-002/05-timetable-two-booked.jpg",
       "state": "week booked",
       "page": "/pages/timetable.html",
       "feature": "My week",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "78614ad110b9f011dbbfe8a301bf2b60d08324e043c37bd45414ca5a20a541a9",
-      "bytes": 122261
+      "sha256": "ac3e6f230e3bf2a99e5ad67a1323119eec6bb254b93ac3bcfcfee20fc4bedbee",
+      "bytes": 106589
     },
     {
       "id": "classes-desktop",
       "file": "06-classes-desktop.jpg",
-      "relativePath": "screenshots/run-001/06-classes-desktop.jpg",
+      "relativePath": "screenshots/run-002/06-classes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/classes.html",
       "feature": "class library",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a93e9c2a322e85f7bb8d68ad5448938b69e0889f46ce0fff9fb4b51deb92e325",
-      "bytes": 277432
+      "sha256": "61f4cf9e4685f803487f5b74c5d25cc8b30ef124c3caf28600d6b5ad3afa7de6",
+      "bytes": 244471
     },
     {
       "id": "classes-filtered",
       "file": "07-classes-filtered.jpg",
-      "relativePath": "screenshots/run-001/07-classes-filtered.jpg",
+      "relativePath": "screenshots/run-002/07-classes-filtered.jpg",
       "state": "conditioning filter",
       "page": "/pages/classes.html",
       "feature": "class filter",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "290e1fdcf242207a360a522fabcc06e0d0ab27bc3e3daf0dfe049279b20f157f",
-      "bytes": 166050
+      "sha256": "329c44a92636f070148d119a85c7bdb1525be5050e67fb1febf6f0c451290caf",
+      "bytes": 145743
     },
     {
       "id": "membership-desktop",
       "file": "08-membership-desktop.jpg",
-      "relativePath": "screenshots/run-001/08-membership-desktop.jpg",
+      "relativePath": "screenshots/run-002/08-membership-desktop.jpg",
       "state": "desktop",
       "page": "/pages/membership.html",
       "feature": "membership",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a3aaa296763c622666c3626468c6748fe63e8f2c6ace544a68d6f5ddd200b3b8",
-      "bytes": 207496
+      "sha256": "fbd6faa344141e036b1ecb5e455b85d0602f8bcbe98249341e112764ac691716",
+      "bytes": 194529
     },
     {
       "id": "membership-annual",
       "file": "09-membership-annual.jpg",
-      "relativePath": "screenshots/run-001/09-membership-annual.jpg",
+      "relativePath": "screenshots/run-002/09-membership-annual.jpg",
       "state": "annual billing",
       "page": "/pages/membership.html",
       "feature": "billing toggle",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "86dcc8262cbe5ad1b8479c5bc943d4c5b41ac42e9b44099a8f1b388b954e4e72",
-      "bytes": 207531
+      "sha256": "1c38955b30da2c400d1aa2c2cf3b5c4e6b389f56d9c3abf1cff6635237c7d574",
+      "bytes": 196075
     },
     {
       "id": "membership-joined",
       "file": "10-membership-joined.jpg",
-      "relativePath": "screenshots/run-001/10-membership-joined.jpg",
+      "relativePath": "screenshots/run-002/10-membership-joined.jpg",
       "state": "induction requested",
       "page": "/pages/membership.html",
       "feature": "join confirmation",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "29e34ebb0c7fd09b252aa58a0189986a5f2d55d7ac57392c032344d36229f3c3",
-      "bytes": 237832
+      "sha256": "b319807a08aacc82b71e4d5dfc2529986afb8be0a7b5ab0782f1f84d3bc7a30f",
+      "bytes": 220516
     },
     {
       "id": "coaches-desktop",
       "file": "11-coaches-desktop.jpg",
-      "relativePath": "screenshots/run-001/11-coaches-desktop.jpg",
+      "relativePath": "screenshots/run-002/11-coaches-desktop.jpg",
       "state": "desktop",
       "page": "/pages/coaches.html",
       "feature": "coaches",
@@ -294,13 +294,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e3b06310ce8e7e5047d4ff7ef5967a7551d45c83fb75b337e6b6cc5c28261dd9",
-      "bytes": 264268
+      "sha256": "893d67ea2baf3787c25c1fd06c53a2a12067b02c368295dd5b687cf285e7384d",
+      "bytes": 239347
     },
     {
       "id": "timetable-mobile",
       "file": "12-timetable-mobile.jpg",
-      "relativePath": "screenshots/run-001/12-timetable-mobile.jpg",
+      "relativePath": "screenshots/run-002/12-timetable-mobile.jpg",
       "state": "mobile",
       "page": "/pages/timetable.html",
       "feature": "timetable mobile",
@@ -314,20 +314,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c2f8c36abc09d63dcdea3e17e76a00bae63f90311d3fee70cfe8fc47be0fdd86",
-      "bytes": 86133
+      "sha256": "e35a42315ca3277f7722cf228d7d53e594a273e0e3bd8487971c9ca648985f12",
+      "bytes": 82073
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T07:40:51.488612Z",
-    "markdownSha256": "ff2875fae968960055eb51a977e8d6afc94a7e4b8dc492f4a75c084f24bf960c",
-    "pdfSha256": "335f7fb26d5d69d7100e13d6b2d20225f3378d97faacf8307582d1baa0cd7154",
-    "seal": "e54dabb12b2b8a4aff791b2582c839c665799cff40aeb91e4a3773f412e48a69"
+    "runAt": "2026-12-17T11:41:32.217687Z",
+    "markdownSha256": "ecef7ac9122cf842d32eedd8aabf4dc9f8dbe9f90338c130f2bcffea576e5f21",
+    "pdfSha256": "467df009c170741a5be49fd4cca542706661b66b1e2171c52c10692510d419bd",
+    "seal": "ba228459ebbbd5289492e1939b883c3809ed6012d6b831dc653b066da990e554"
   },
   "summary": {
     "total": 12,
@@ -346,11 +346,19 @@
       "runId": "run-001",
       "date": "2026-12-17T07:40:51.488612Z",
       "summary": "Initial sealed verification package with 12 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-17T11:41:32.217687Z",
+      "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 12 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "e54dabb12b2b8a4aff791b2582c839c665799cff40aeb91e4a3773f412e48a69",
+    "digest": "ba228459ebbbd5289492e1939b883c3809ed6012d6b831dc653b066da990e554",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

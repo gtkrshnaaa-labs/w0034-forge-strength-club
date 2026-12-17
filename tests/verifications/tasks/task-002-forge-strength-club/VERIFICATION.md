@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-17T07:40:51.488612Z
+- Revision: 2
+- Generated: 2026-12-17T11:41:32.217687Z
 - Project: Forge Strength Club
 - Target: http://127.0.0.1:4343/
-- Git commit: `bfe80b10e5587e9fc1a766dc461c357fb4209c1e`
+- Git commit: `7497ee2aa2141a6e491b30d39e02e00d6e4002f7`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -61,24 +61,24 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| timetable-desktop | `/pages/timetable.html` | timetable | yes | passed | 100/100 | PASS | PASS | [timetable-desktop](screenshots/run-001/03-timetable-desktop.jpg) |
-| timetable-booked | `/pages/timetable.html` | class booking | yes | passed | 100/100 | PASS | PASS | [timetable-booked](screenshots/run-001/04-timetable-booked.jpg) |
-| timetable-two-booked | `/pages/timetable.html` | My week | yes | passed | 100/100 | PASS | PASS | [timetable-two-booked](screenshots/run-001/05-timetable-two-booked.jpg) |
-| classes-desktop | `/pages/classes.html` | class library | yes | passed | 100/100 | PASS | PASS | [classes-desktop](screenshots/run-001/06-classes-desktop.jpg) |
-| classes-filtered | `/pages/classes.html` | class filter | yes | passed | 100/100 | PASS | PASS | [classes-filtered](screenshots/run-001/07-classes-filtered.jpg) |
-| membership-desktop | `/pages/membership.html` | membership | yes | passed | 100/100 | PASS | PASS | [membership-desktop](screenshots/run-001/08-membership-desktop.jpg) |
-| membership-annual | `/pages/membership.html` | billing toggle | yes | passed | 100/100 | PASS | PASS | [membership-annual](screenshots/run-001/09-membership-annual.jpg) |
-| membership-joined | `/pages/membership.html` | join confirmation | yes | passed | 100/100 | PASS | PASS | [membership-joined](screenshots/run-001/10-membership-joined.jpg) |
-| coaches-desktop | `/pages/coaches.html` | coaches | yes | passed | 100/100 | PASS | PASS | [coaches-desktop](screenshots/run-001/11-coaches-desktop.jpg) |
-| timetable-mobile | `/pages/timetable.html` | timetable mobile | yes | passed | 100/100 | PASS | PASS | [timetable-mobile](screenshots/run-001/12-timetable-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| timetable-desktop | `/pages/timetable.html` | timetable | yes | passed | 100/100 | PASS | PASS | [timetable-desktop](screenshots/run-002/03-timetable-desktop.jpg) |
+| timetable-booked | `/pages/timetable.html` | class booking | yes | passed | 100/100 | PASS | PASS | [timetable-booked](screenshots/run-002/04-timetable-booked.jpg) |
+| timetable-two-booked | `/pages/timetable.html` | My week | yes | passed | 100/100 | PASS | PASS | [timetable-two-booked](screenshots/run-002/05-timetable-two-booked.jpg) |
+| classes-desktop | `/pages/classes.html` | class library | yes | passed | 100/100 | PASS | PASS | [classes-desktop](screenshots/run-002/06-classes-desktop.jpg) |
+| classes-filtered | `/pages/classes.html` | class filter | yes | passed | 100/100 | PASS | PASS | [classes-filtered](screenshots/run-002/07-classes-filtered.jpg) |
+| membership-desktop | `/pages/membership.html` | membership | yes | passed | 100/100 | PASS | PASS | [membership-desktop](screenshots/run-002/08-membership-desktop.jpg) |
+| membership-annual | `/pages/membership.html` | billing toggle | yes | passed | 100/100 | PASS | PASS | [membership-annual](screenshots/run-002/09-membership-annual.jpg) |
+| membership-joined | `/pages/membership.html` | join confirmation | yes | passed | 100/100 | PASS | PASS | [membership-joined](screenshots/run-002/10-membership-joined.jpg) |
+| coaches-desktop | `/pages/coaches.html` | coaches | yes | passed | 100/100 | PASS | PASS | [coaches-desktop](screenshots/run-002/11-coaches-desktop.jpg) |
+| timetable-mobile | `/pages/timetable.html` | timetable mobile | yes | passed | 100/100 | PASS | PASS | [timetable-mobile](screenshots/run-002/12-timetable-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -90,13 +90,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -108,13 +108,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### timetable-desktop
 
-![timetable-desktop](screenshots/run-001/03-timetable-desktop.jpg)
+![timetable-desktop](screenshots/run-002/03-timetable-desktop.jpg)
 
 - Page: `/pages/timetable.html`
 - Feature: timetable
@@ -126,13 +126,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-timetable-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-timetable-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### timetable-booked
 
-![timetable-booked](screenshots/run-001/04-timetable-booked.jpg)
+![timetable-booked](screenshots/run-002/04-timetable-booked.jpg)
 
 - Page: `/pages/timetable.html`
 - Feature: class booking
@@ -144,13 +144,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-timetable-booked.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-timetable-booked.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### timetable-two-booked
 
-![timetable-two-booked](screenshots/run-001/05-timetable-two-booked.jpg)
+![timetable-two-booked](screenshots/run-002/05-timetable-two-booked.jpg)
 
 - Page: `/pages/timetable.html`
 - Feature: My week
@@ -162,13 +162,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-timetable-two-booked.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-timetable-two-booked.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### classes-desktop
 
-![classes-desktop](screenshots/run-001/06-classes-desktop.jpg)
+![classes-desktop](screenshots/run-002/06-classes-desktop.jpg)
 
 - Page: `/pages/classes.html`
 - Feature: class library
@@ -180,13 +180,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-classes-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-classes-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### classes-filtered
 
-![classes-filtered](screenshots/run-001/07-classes-filtered.jpg)
+![classes-filtered](screenshots/run-002/07-classes-filtered.jpg)
 
 - Page: `/pages/classes.html`
 - Feature: class filter
@@ -198,13 +198,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-classes-filtered.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-classes-filtered.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### membership-desktop
 
-![membership-desktop](screenshots/run-001/08-membership-desktop.jpg)
+![membership-desktop](screenshots/run-002/08-membership-desktop.jpg)
 
 - Page: `/pages/membership.html`
 - Feature: membership
@@ -216,13 +216,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-membership-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-membership-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### membership-annual
 
-![membership-annual](screenshots/run-001/09-membership-annual.jpg)
+![membership-annual](screenshots/run-002/09-membership-annual.jpg)
 
 - Page: `/pages/membership.html`
 - Feature: billing toggle
@@ -234,13 +234,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-membership-annual.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-membership-annual.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### membership-joined
 
-![membership-joined](screenshots/run-001/10-membership-joined.jpg)
+![membership-joined](screenshots/run-002/10-membership-joined.jpg)
 
 - Page: `/pages/membership.html`
 - Feature: join confirmation
@@ -252,13 +252,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-membership-joined.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-membership-joined.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### coaches-desktop
 
-![coaches-desktop](screenshots/run-001/11-coaches-desktop.jpg)
+![coaches-desktop](screenshots/run-002/11-coaches-desktop.jpg)
 
 - Page: `/pages/coaches.html`
 - Feature: coaches
@@ -270,13 +270,13 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-coaches-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-coaches-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### timetable-mobile
 
-![timetable-mobile](screenshots/run-001/12-timetable-mobile.jpg)
+![timetable-mobile](screenshots/run-002/12-timetable-mobile.jpg)
 
 - Page: `/pages/timetable.html`
 - Feature: timetable mobile
@@ -288,15 +288,17 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/12-timetable-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/12-timetable-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Automated Playwright and axe checks pass with zero violations; all required screenshots were reviewed at 100/100.
+- Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
+- The audit findings and revised art direction are documented in `docs/design-audit.md`.
+- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -311,13 +313,15 @@ Complete Industrial strength gym with a bookable weekly timetable, class library
 
 ## Existing Evidence Audit
 
-- Revision 1 seals fresh evidence under `screenshots/run-001` at 100/100.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 12 | 2026-12-17T07:40:51.488612Z |
+| 2 | verified | 100/100 | run-002 | 12 | 2026-12-17T11:41:32.217687Z |
 
 ## Verification Seal
 
