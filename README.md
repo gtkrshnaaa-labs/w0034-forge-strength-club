@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Industrial training floor with bone paper, black steel, safety orange, Anton condensed display, and cut-corner blocks. A raw, high-contrast training sheet: uppercase Anton headlines, hazard-tape rules, cut-corner buttons, ledger-style timetable slots, and black console panels with safety orange signals. All visual styling lives in a single bespoke `src/styles/site.css`.
+Premium strength-performance system with near-black steel, chalk bone, restrained ember accent, Barlow Condensed display, and Inter body text. A photography-first performance gym identity with dark image plates, hairline rules, soft-radius cards, segmented day tabs, and understated 8px controls. Calm editorial spacing and refined typography replace the hazard-tape and cut-corner treatment.
 
 ## Features
 

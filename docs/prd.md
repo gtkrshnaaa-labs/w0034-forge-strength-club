@@ -5,7 +5,7 @@
 - Concept: Industrial strength gym with a bookable weekly timetable, class library, membership toggle, and coaches
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Industrial training floor with bone paper, black steel, safety orange, Anton condensed display, and cut-corner blocks
+- Design direction: Premium strength-performance system with near-black steel, chalk bone, restrained ember accent, Barlow Condensed display, and Inter body text
 
 ## 1. Product Summary
 Forge Strength Club is a design stock strength gym site. It presents a bookable weekly timetable with capped class spots, a filterable class library, monthly and annual membership pricing with a join form, and coach profiles.
@@ -24,7 +24,7 @@ Forge Strength Club is a design stock strength gym site. It presents a bookable 
 Adults new to strength training, returning lifters, and busy professionals looking for coached small-group sessions in a no-nonsense room.
 
 ## 5. Brand and Visual Direction
-A raw, high-contrast training sheet: uppercase Anton headlines, hazard-tape rules, cut-corner buttons, ledger-style timetable slots, and black console panels with safety orange signals. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A photography-first performance gym identity with dark image plates, hairline rules, soft-radius cards, segmented day tabs, and understated 8px controls. Calm editorial spacing and refined typography replace the hazard-tape and cut-corner treatment. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
